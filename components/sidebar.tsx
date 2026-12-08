@@ -19,6 +19,7 @@ import {
   X,
   Users,
 } from "lucide-react";
+import { InstallButton } from "./install-button";
 
 const main = [
   { href: "/", label: "Home", icon: Home },
@@ -105,6 +106,7 @@ export function Sidebar() {
             Open any title and press <span className="text-violet-300">Watch Together</span> to
             share a party link.
           </p>
+          <InstallButton />
         </div>
       </aside>
     </>
